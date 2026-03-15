@@ -566,6 +566,105 @@ body {
 .footer-info { text-align: right; }
 .footer-version { font-size: 12px; color: rgba(255,255,255,.3); font-family: var(--ff-display); font-weight: 600; text-transform: uppercase; letter-spacing: .06em; }
 .footer-team { font-size: 13px; color: rgba(255,255,255,.5); margin-top: 4px; }
+
+/* ─── RESPONSIVE ──────────────────────────────── */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .page { padding: 40px 24px 80px; }
+  .cover { padding: 48px 40px; }
+  .cover-inner { flex-direction: column; gap: 28px; }
+  .cover-title { font-size: 34px; }
+  .cover-badge { align-self: flex-start; }
+  .palette-grid { grid-template-columns: repeat(3, 1fr); }
+  .color-usage-grid { grid-template-columns: repeat(2, 1fr); }
+  .font-pair-grid { grid-template-columns: 1fr; }
+  .logo-grid { grid-template-columns: 1fr 1fr; }
+  .logo-rules { grid-template-columns: 1fr; }
+  .shadow-row { grid-template-columns: repeat(2, 1fr); }
+  .gradient-row { grid-template-columns: 1fr; gap: 10px; }
+  .type-row { grid-template-columns: 180px 1fr; }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .page { padding: 20px 16px 60px; }
+
+  .cover { padding: 32px 20px; border-radius: 16px; margin-bottom: 20px; }
+  .cover-inner { flex-direction: column; gap: 20px; }
+  .cover-title { font-size: 26px; letter-spacing: -1px; }
+  .cover-sub { font-size: 13px; }
+  .cover-meta { flex-direction: column; gap: 10px; }
+  .cover-badge { display: none; }
+
+  .section { padding: 24px 16px; border-radius: 14px; margin-bottom: 14px; }
+  .section-header { flex-wrap: wrap; gap: 8px; margin-bottom: 20px; padding-bottom: 16px; }
+  .section-title { font-size: 17px; }
+  .section-desc { display: none; }
+
+  .logo-grid { grid-template-columns: 1fr; gap: 12px; }
+  .logo-rules { grid-template-columns: 1fr; gap: 10px; }
+
+  .palette-grid { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  .color-block { height: 56px; }
+  .color-info { padding: 8px 10px; }
+  .color-hex { font-size: 11px; }
+  .color-name { font-size: 10px; }
+  .color-role { font-size: 9px; line-height: 1.3; }
+  .color-usage-grid { grid-template-columns: 1fr; gap: 10px; }
+  .gradient-row { grid-template-columns: 1fr; gap: 8px; }
+  .grad-pill { padding: 0 16px; height: 52px; }
+  .grad-pill-label { font-size: 13px; }
+  .grad-pill-val { font-size: 10px; }
+
+  .font-pair-grid { grid-template-columns: 1fr; gap: 12px; }
+  .font-pair-sample-display { font-size: 24px; }
+  .type-row { grid-template-columns: 1fr; gap: 6px; padding: 14px 0; }
+
+  .space-row { grid-template-columns: 90px 1fr; gap: 8px; }
+  .space-val { font-size: 11px; }
+
+  .radius-row { gap: 10px; flex-wrap: wrap; }
+  .radius-box { width: 48px; height: 48px; }
+  .radius-label { font-size: 10px; }
+
+  .shadow-row { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .shadow-card { padding: 14px 10px; }
+  .shadow-name { font-size: 12px; }
+
+  .comp-row { gap: 8px; flex-wrap: wrap; }
+  .btn { font-size: 12px; padding: 8px 14px; }
+
+  .input-demo { width: 160px; font-size: 12px; padding: 9px 10px; }
+
+  .figma-step { grid-template-columns: 30px 1fr; gap: 10px; }
+  .figma-step-num { width: 30px; height: 30px; font-size: 12px; border-radius: 8px; flex-shrink: 0; }
+  .figma-step-title { font-size: 13px; }
+  .figma-step-desc { font-size: 12px; }
+
+  .guide-footer { flex-direction: column; align-items: center; gap: 16px; padding: 28px 20px; text-align: center; border-radius: 16px; }
+  .footer-info { text-align: center; }
+  .footer-brand { justify-content: center; }
+
+  .grid-demo .grid-visual { gap: 4px; }
+  .grid-col-demo { font-size: 10px; padding: 8px 4px; }
+
+  .sub-label { font-size: 10px; margin-top: 24px; margin-bottom: 12px; }
+}
+
+/* Mobile pequeno */
+@media (max-width: 420px) {
+  .page { padding: 12px 10px 48px; }
+  .cover { padding: 24px 16px; }
+  .cover-title { font-size: 22px; }
+  .palette-grid { grid-template-columns: repeat(2, 1fr); gap: 6px; }
+  .shadow-row { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .btn { font-size: 11px; padding: 7px 12px; border-radius: 8px; }
+  .section { padding: 20px 14px; }
+  .section-num { width: 28px; height: 28px; font-size: 11px; border-radius: 7px; }
+  .section-title { font-size: 16px; }
+  .figma-steps { gap: 12px; }
+}
 </style>
 </head>
 <body>
